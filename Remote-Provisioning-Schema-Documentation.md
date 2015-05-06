@@ -13,7 +13,7 @@ Some editors can support inline schema validation and might require the schema l
 ~~~ 
 <p:Provisioning xmlns:p="http://github.com/OfficeDev/PnP-Provisioning-Schema/0.5"
                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-                xsi:schemaLocation="https://github.com/OfficeDev/PnP-Provisioning-Schema/blob/0.5/OfficeProvisioningSchema-0.5.xsd"
+                xsi:schemaLocation="http://github.com/OfficeDev/PnP-Provisioning-Schema/0.5   https://raw.githubusercontent.com/OfficeDev/PnP-Provisioning-Schema/0.5/OfficeProvisioningSchema-0.5.xsd"
   >
 ~~~
 
